@@ -1,5 +1,5 @@
 ﻿window.__TAREFAS_DATA = {
-  "gerado_em": "2026-11-29T14:44:03-03:00",
+  "gerado_em": "2026-11-29T21:03:16-03:00",
   "calendario": {
     "fonte": "google_calendar_public_ics",
     "nome": "4º ano - Turma A",
@@ -15,58 +15,6 @@
     "eventos": 11
   },
   "itens": [
-    {
-      "id": "7pq87mm2j0etttod59hsbgbd79@google.com",
-      "tipo": "evento",
-      "materia": "Geral",
-      "titulo": "Reav. Final: Ciências Naturais",
-      "descricao": "",
-      "resumo_original": "Reav. Final: Ciências Naturais",
-      "local": "",
-      "data_evento": "2026-12-08",
-      "prazo": "2026-12-08",
-      "urgencia": "proximos_dias",
-      "fonte": "google_calendar"
-    },
-    {
-      "id": "2f3blh80osgiu39d4ljnldbh0h@google.com",
-      "tipo": "evento",
-      "materia": "Português",
-      "titulo": "Reav. Final: Língua Portuguesa",
-      "descricao": "",
-      "resumo_original": "Reav. Final: Língua Portuguesa",
-      "local": "",
-      "data_evento": "2026-12-07",
-      "prazo": "2026-12-07",
-      "urgencia": "proximos_dias",
-      "fonte": "google_calendar"
-    },
-    {
-      "id": "7ma9n6bt9qhmsrukdvl8sdtlum@google.com#2026-11-30",
-      "tipo": "tarefa",
-      "materia": "Geografia",
-      "titulo": "Assunto: XLVI Exposição Multidisciplinar/Science Exhibit Convidamos toda a comunidade escolar para a XLVI Exposição Multidisciplinar e Science Exhibit , que acontecerá no dia 28 de novembro (sábado), das 9h às 13h . Destaques da programação: - Exposição Multidisciplinar: Trabalhos de Arte, diversas disciplinas e demonstrações de Introdução à Robótica do Ensino Fundamental. - Science Exhibit: Projeto sobre o Cerrado (inspirado em Pequenos Exploradores da National Geographic). - Lançamento do livro: \"Redações & Confissões - Volume 23\" , com entrega e sessão de autógrafos. Programação de horários Entrega dos livros e autógrafos: - 9h – 9h30: 1º ano / 8º ano - 9h30 – 10h: 2º ano / 7º ano - 10h – 10h30: 3º ano / 6º ano - 11h – 11h30: 4º ano / 5º ano - 11h30 – 12h: 1ª a 3ª série (Ensino Médio) - 12h – 12h30: 9º ano Apresentações musicais em Inglês: (arquibancada) - 10h40: 1º, 2º e 3º anos (turmas A, B e C) - 11h20: 1º, 2º e 3º anos (turmas D, E e F) Contamos com a sua presença para celebrar o conhecimento, a arte e o protagonismo de nossos alunos!",
-      "descricao": "Assunto: XLVI Exposição Multidisciplinar/Science Exhibit Convidamos toda a comunidade escolar para a XLVI Exposição Multidisciplinar e Science Exhibit , que acontecerá no dia 28 de novembro (sábado), das 9h às 13h . Destaques da programação: - Exposição Multidisciplinar: Trabalhos de Arte, diversas disciplinas e demonstrações de Introdução à Robótica do Ensino Fundamental. - Science Exhibit: Projeto sobre o Cerrado (inspirado em Pequenos Exploradores da National Geographic). - Lançamento do livro: \"Redações & Confissões - Volume 23\" , com entrega e sessão de autógrafos. Programação de horários Entrega dos livros e autógrafos: - 9h – 9h30: 1º ano / 8º ano - 9h30 – 10h: 2º ano / 7º ano - 10h – 10h30: 3º ano / 6º ano - 11h – 11h30: 4º ano / 5º ano - 11h30 – 12h: 1ª a 3ª série (Ensino Médio) - 12h – 12h30: 9º ano Apresentações musicais em Inglês: (arquibancada) - 10h40: 1º, 2º e 3º anos (turmas A, B e C) - 11h20: 1º, 2º e 3º anos (turmas D, E e F) Contamos com a sua presença para celebrar o conhecimento, a arte e o protagonismo de nossos alunos!",
-      "resumo_original": "XLVI Exposição Multidisciplinar",
-      "local": "",
-      "data_evento": "2026-11-28",
-      "prazo": "2026-11-30",
-      "urgencia": "amanha",
-      "fonte": "google_calendar"
-    },
-    {
-      "id": "7k231fct8hq0rueq5amk99d005@google.com",
-      "tipo": "evento",
-      "materia": "Matemática",
-      "titulo": "Reav. Final: Matemática",
-      "descricao": "",
-      "resumo_original": "Reav. Final: Matemática",
-      "local": "",
-      "data_evento": "2026-12-10",
-      "prazo": "2026-12-10",
-      "urgencia": "proximos_dias",
-      "fonte": "google_calendar"
-    },
     {
       "id": "0a513vh847ppnl16usjqrdf3qp@google.com#2027-11-10",
       "tipo": "tarefa",
@@ -107,6 +55,71 @@
       "fonte": "google_calendar"
     },
     {
+      "id": "2f3blh80osgiu39d4ljnldbh0h@google.com",
+      "tipo": "evento",
+      "materia": "Português",
+      "titulo": "Reav. Final: Língua Portuguesa",
+      "descricao": "",
+      "resumo_original": "Reav. Final: Língua Portuguesa",
+      "local": "",
+      "data_evento": "2026-12-07",
+      "prazo": "2026-12-07",
+      "urgencia": "proximos_dias",
+      "fonte": "google_calendar"
+    },
+    {
+      "id": "7ma9n6bt9qhmsrukdvl8sdtlum@google.com#2026-11-30",
+      "tipo": "tarefa",
+      "materia": "Geografia",
+      "titulo": "Assunto: XLVI Exposição Multidisciplinar/Science Exhibit Convidamos toda a comunidade escolar para a XLVI Exposição Multidisciplinar e Science Exhibit , que acontecerá no dia 28 de novembro (sábado), das 9h às 13h . Destaques da programação: - Exposição Multidisciplinar: Trabalhos de Arte, diversas disciplinas e demonstrações de Introdução à Robótica do Ensino Fundamental. - Science Exhibit: Projeto sobre o Cerrado (inspirado em Pequenos Exploradores da National Geographic). - Lançamento do livro: \"Redações & Confissões - Volume 23\" , com entrega e sessão de autógrafos. Programação de horários Entrega dos livros e autógrafos: - 9h – 9h30: 1º ano / 8º ano - 9h30 – 10h: 2º ano / 7º ano - 10h – 10h30: 3º ano / 6º ano - 11h – 11h30: 4º ano / 5º ano - 11h30 – 12h: 1ª a 3ª série (Ensino Médio) - 12h – 12h30: 9º ano Apresentações musicais em Inglês: (arquibancada) - 10h40: 1º, 2º e 3º anos (turmas A, B e C) - 11h20: 1º, 2º e 3º anos (turmas D, E e F) Contamos com a sua presença para celebrar o conhecimento, a arte e o protagonismo de nossos alunos!",
+      "descricao": "Assunto: XLVI Exposição Multidisciplinar/Science Exhibit Convidamos toda a comunidade escolar para a XLVI Exposição Multidisciplinar e Science Exhibit , que acontecerá no dia 28 de novembro (sábado), das 9h às 13h . Destaques da programação: - Exposição Multidisciplinar: Trabalhos de Arte, diversas disciplinas e demonstrações de Introdução à Robótica do Ensino Fundamental. - Science Exhibit: Projeto sobre o Cerrado (inspirado em Pequenos Exploradores da National Geographic). - Lançamento do livro: \"Redações & Confissões - Volume 23\" , com entrega e sessão de autógrafos. Programação de horários Entrega dos livros e autógrafos: - 9h – 9h30: 1º ano / 8º ano - 9h30 – 10h: 2º ano / 7º ano - 10h – 10h30: 3º ano / 6º ano - 11h – 11h30: 4º ano / 5º ano - 11h30 – 12h: 1ª a 3ª série (Ensino Médio) - 12h – 12h30: 9º ano Apresentações musicais em Inglês: (arquibancada) - 10h40: 1º, 2º e 3º anos (turmas A, B e C) - 11h20: 1º, 2º e 3º anos (turmas D, E e F) Contamos com a sua presença para celebrar o conhecimento, a arte e o protagonismo de nossos alunos!",
+      "resumo_original": "XLVI Exposição Multidisciplinar",
+      "local": "",
+      "data_evento": "2026-11-28",
+      "prazo": "2026-11-30",
+      "urgencia": "amanha",
+      "fonte": "google_calendar"
+    },
+    {
+      "id": "7pq87mm2j0etttod59hsbgbd79@google.com",
+      "tipo": "evento",
+      "materia": "Geral",
+      "titulo": "Reav. Final: Ciências Naturais",
+      "descricao": "",
+      "resumo_original": "Reav. Final: Ciências Naturais",
+      "local": "",
+      "data_evento": "2026-12-08",
+      "prazo": "2026-12-08",
+      "urgencia": "proximos_dias",
+      "fonte": "google_calendar"
+    },
+    {
+      "id": "7k231fct8hq0rueq5amk99d005@google.com",
+      "tipo": "evento",
+      "materia": "Matemática",
+      "titulo": "Reav. Final: Matemática",
+      "descricao": "",
+      "resumo_original": "Reav. Final: Matemática",
+      "local": "",
+      "data_evento": "2026-12-10",
+      "prazo": "2026-12-10",
+      "urgencia": "proximos_dias",
+      "fonte": "google_calendar"
+    },
+    {
+      "id": "2a8r2ulf6kpufdh54mdi7k6cn9@google.com",
+      "tipo": "evento",
+      "materia": "Geografia",
+      "titulo": "Reav. Final: Geografia",
+      "descricao": "",
+      "resumo_original": "Reav. Final: Geografia",
+      "local": "",
+      "data_evento": "2026-12-09",
+      "prazo": "2026-12-09",
+      "urgencia": "proximos_dias",
+      "fonte": "google_calendar"
+    },
+    {
       "id": "2j61284jsv4psjkgh726h4fje4@google.com#2026-11-30",
       "tipo": "evento",
       "materia": "Geral",
@@ -130,6 +143,19 @@
       "data_evento": "2026-11-30",
       "prazo": "2026-12-03",
       "urgencia": "esta_semana",
+      "fonte": "google_calendar"
+    },
+    {
+      "id": "1ucai1fhvuiqk8o4glv5i1aps4@google.com",
+      "tipo": "evento",
+      "materia": "Geral",
+      "titulo": "Natal de Nosso Senhor Jesus Cristo",
+      "descricao": "Confira os horários de Missa nas Redes Sociais do Colégio e da Paróquia Santo Agostinho e Santa Rita de Cássia.",
+      "resumo_original": "Natal de Nosso Senhor Jesus Cristo",
+      "local": "",
+      "data_evento": "2026-12-25",
+      "prazo": "2026-12-25",
+      "urgencia": "proximos_dias",
       "fonte": "google_calendar"
     },
     {
@@ -159,28 +185,15 @@
       "fonte": "google_calendar"
     },
     {
-      "id": "2a8r2ulf6kpufdh54mdi7k6cn9@google.com",
+      "id": "2ea2b6dudvurc4ap7j4bma6cba@google.com",
       "tipo": "evento",
-      "materia": "Geografia",
-      "titulo": "Reav. Final: Geografia",
+      "materia": "História",
+      "titulo": "Reav. Final: História",
       "descricao": "",
-      "resumo_original": "Reav. Final: Geografia",
+      "resumo_original": "Reav. Final: História",
       "local": "",
-      "data_evento": "2026-12-09",
-      "prazo": "2026-12-09",
-      "urgencia": "proximos_dias",
-      "fonte": "google_calendar"
-    },
-    {
-      "id": "1ucai1fhvuiqk8o4glv5i1aps4@google.com",
-      "tipo": "evento",
-      "materia": "Geral",
-      "titulo": "Natal de Nosso Senhor Jesus Cristo",
-      "descricao": "Confira os horários de Missa nas Redes Sociais do Colégio e da Paróquia Santo Agostinho e Santa Rita de Cássia.",
-      "resumo_original": "Natal de Nosso Senhor Jesus Cristo",
-      "local": "",
-      "data_evento": "2026-12-25",
-      "prazo": "2026-12-25",
+      "data_evento": "2026-12-11",
+      "prazo": "2026-12-11",
       "urgencia": "proximos_dias",
       "fonte": "google_calendar"
     },
@@ -194,19 +207,6 @@
       "local": "",
       "data_evento": "2026-12-18",
       "prazo": "2026-12-18",
-      "urgencia": "proximos_dias",
-      "fonte": "google_calendar"
-    },
-    {
-      "id": "2ea2b6dudvurc4ap7j4bma6cba@google.com",
-      "tipo": "evento",
-      "materia": "História",
-      "titulo": "Reav. Final: História",
-      "descricao": "",
-      "resumo_original": "Reav. Final: História",
-      "local": "",
-      "data_evento": "2026-12-11",
-      "prazo": "2026-12-11",
       "urgencia": "proximos_dias",
       "fonte": "google_calendar"
     }
