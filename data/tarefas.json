@@ -1,5 +1,5 @@
 ﻿{
-  "gerado_em": "2026-12-04T04:50:34-03:00",
+  "gerado_em": "2026-12-04T13:55:42-03:00",
   "calendario": {
     "fonte": "google_calendar_public_ics",
     "nome": "4º ano - Turma A",
@@ -15,6 +15,19 @@
     "eventos": 9
   },
   "itens": [
+    {
+      "id": "7k231fct8hq0rueq5amk99d005@google.com",
+      "tipo": "evento",
+      "materia": "Matemática",
+      "titulo": "Reav. Final: Matemática",
+      "descricao": "",
+      "resumo_original": "Reav. Final: Matemática",
+      "local": "",
+      "data_evento": "2026-12-10",
+      "prazo": "2026-12-10",
+      "urgencia": "esta_semana",
+      "fonte": "google_calendar"
+    },
     {
       "id": "0a513vh847ppnl16usjqrdf3qp@google.com#2027-11-10",
       "tipo": "tarefa",
@@ -55,41 +68,15 @@
       "fonte": "google_calendar"
     },
     {
-      "id": "4fgt8cc6ejk5ofs9b539ko0r12@google.com",
-      "tipo": "evento",
-      "materia": "Inglês",
-      "titulo": "Reav. Final: Língua Inglesa",
-      "descricao": "",
-      "resumo_original": "Reav. Final: Língua Inglesa",
-      "local": "",
-      "data_evento": "2026-12-14",
-      "prazo": "2026-12-14",
-      "urgencia": "proximos_dias",
-      "fonte": "google_calendar"
-    },
-    {
-      "id": "7pq87mm2j0etttod59hsbgbd79@google.com",
+      "id": "59mhfs1ubi7c7l3j11guaak1ns@google.com",
       "tipo": "evento",
       "materia": "Geral",
-      "titulo": "Reav. Final: Ciências Naturais",
-      "descricao": "",
-      "resumo_original": "Reav. Final: Ciências Naturais",
-      "local": "",
-      "data_evento": "2026-12-08",
-      "prazo": "2026-12-08",
-      "urgencia": "esta_semana",
-      "fonte": "google_calendar"
-    },
-    {
-      "id": "1ucai1fhvuiqk8o4glv5i1aps4@google.com",
-      "tipo": "evento",
-      "materia": "Geral",
-      "titulo": "Natal de Nosso Senhor Jesus Cristo",
+      "titulo": "Véspera do Natal de Nosso Senhor Jesus Cristo",
       "descricao": "Confira os horários de Missa nas Redes Sociais do Colégio e da Paróquia Santo Agostinho e Santa Rita de Cássia.",
-      "resumo_original": "Natal de Nosso Senhor Jesus Cristo",
+      "resumo_original": "Véspera do Natal de Nosso Senhor Jesus Cristo",
       "local": "",
-      "data_evento": "2026-12-25",
-      "prazo": "2026-12-25",
+      "data_evento": "2026-12-24",
+      "prazo": "2026-12-24",
       "urgencia": "proximos_dias",
       "fonte": "google_calendar"
     },
@@ -120,19 +107,6 @@
       "fonte": "google_calendar"
     },
     {
-      "id": "7k231fct8hq0rueq5amk99d005@google.com",
-      "tipo": "evento",
-      "materia": "Matemática",
-      "titulo": "Reav. Final: Matemática",
-      "descricao": "",
-      "resumo_original": "Reav. Final: Matemática",
-      "local": "",
-      "data_evento": "2026-12-10",
-      "prazo": "2026-12-10",
-      "urgencia": "esta_semana",
-      "fonte": "google_calendar"
-    },
-    {
       "id": "2f3blh80osgiu39d4ljnldbh0h@google.com",
       "tipo": "evento",
       "materia": "Português",
@@ -142,6 +116,19 @@
       "local": "",
       "data_evento": "2026-12-07",
       "prazo": "2026-12-07",
+      "urgencia": "esta_semana",
+      "fonte": "google_calendar"
+    },
+    {
+      "id": "7pq87mm2j0etttod59hsbgbd79@google.com",
+      "tipo": "evento",
+      "materia": "Geral",
+      "titulo": "Reav. Final: Ciências Naturais",
+      "descricao": "",
+      "resumo_original": "Reav. Final: Ciências Naturais",
+      "local": "",
+      "data_evento": "2026-12-08",
+      "prazo": "2026-12-08",
       "urgencia": "esta_semana",
       "fonte": "google_calendar"
     },
@@ -159,15 +146,28 @@
       "fonte": "google_calendar"
     },
     {
-      "id": "59mhfs1ubi7c7l3j11guaak1ns@google.com",
+      "id": "4fgt8cc6ejk5ofs9b539ko0r12@google.com",
+      "tipo": "evento",
+      "materia": "Inglês",
+      "titulo": "Reav. Final: Língua Inglesa",
+      "descricao": "",
+      "resumo_original": "Reav. Final: Língua Inglesa",
+      "local": "",
+      "data_evento": "2026-12-14",
+      "prazo": "2026-12-14",
+      "urgencia": "proximos_dias",
+      "fonte": "google_calendar"
+    },
+    {
+      "id": "1ucai1fhvuiqk8o4glv5i1aps4@google.com",
       "tipo": "evento",
       "materia": "Geral",
-      "titulo": "Véspera do Natal de Nosso Senhor Jesus Cristo",
+      "titulo": "Natal de Nosso Senhor Jesus Cristo",
       "descricao": "Confira os horários de Missa nas Redes Sociais do Colégio e da Paróquia Santo Agostinho e Santa Rita de Cássia.",
-      "resumo_original": "Véspera do Natal de Nosso Senhor Jesus Cristo",
+      "resumo_original": "Natal de Nosso Senhor Jesus Cristo",
       "local": "",
-      "data_evento": "2026-12-24",
-      "prazo": "2026-12-24",
+      "data_evento": "2026-12-25",
+      "prazo": "2026-12-25",
       "urgencia": "proximos_dias",
       "fonte": "google_calendar"
     }
