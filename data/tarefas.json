@@ -1,5 +1,5 @@
 ﻿{
-  "gerado_em": "2026-12-04T20:51:51-03:00",
+  "gerado_em": "2026-12-13T14:28:39-03:00",
   "calendario": {
     "fonte": "google_calendar_public_ics",
     "nome": "4º ano - Turma A",
@@ -8,11 +8,11 @@
     "dias_retroativos": 14
   },
   "resumo": {
-    "total_itens": 12,
-    "tarefas": 3,
+    "total_itens": 5,
+    "tarefas": 0,
     "provas": 0,
     "avisos": 0,
-    "eventos": 9
+    "eventos": 5
   },
   "itens": [
     {
@@ -25,7 +25,7 @@
       "local": "",
       "data_evento": "2026-12-14",
       "prazo": "2026-12-14",
-      "urgencia": "proximos_dias",
+      "urgencia": "amanha",
       "fonte": "google_calendar"
     },
     {
@@ -42,15 +42,15 @@
       "fonte": "google_calendar"
     },
     {
-      "id": "2f3blh80osgiu39d4ljnldbh0h@google.com",
+      "id": "10f74hvj6d6nt9nuf76qjciotj@google.com",
       "tipo": "evento",
-      "materia": "Português",
-      "titulo": "Reav. Final: Língua Portuguesa",
+      "materia": "Geral",
+      "titulo": "Encerramento do Ano Letivo",
       "descricao": "",
-      "resumo_original": "Reav. Final: Língua Portuguesa",
+      "resumo_original": "Encerramento do Ano Letivo",
       "local": "",
-      "data_evento": "2026-12-07",
-      "prazo": "2026-12-07",
+      "data_evento": "2026-12-18",
+      "prazo": "2026-12-18",
       "urgencia": "esta_semana",
       "fonte": "google_calendar"
     },
@@ -68,107 +68,16 @@
       "fonte": "google_calendar"
     },
     {
-      "id": "2a8r2ulf6kpufdh54mdi7k6cn9@google.com",
-      "tipo": "evento",
-      "materia": "Geografia",
-      "titulo": "Reav. Final: Geografia",
-      "descricao": "",
-      "resumo_original": "Reav. Final: Geografia",
-      "local": "",
-      "data_evento": "2026-12-09",
-      "prazo": "2026-12-09",
-      "urgencia": "esta_semana",
-      "fonte": "google_calendar"
-    },
-    {
-      "id": "7pq87mm2j0etttod59hsbgbd79@google.com",
+      "id": "6csm4cpjcdj68b9i74p3eb9k6co36bb171hj8b9o6oqjgc9o60p62pj66g@google.com",
       "tipo": "evento",
       "materia": "Geral",
-      "titulo": "Reav. Final: Ciências Naturais",
-      "descricao": "",
-      "resumo_original": "Reav. Final: Ciências Naturais",
+      "titulo": "Práticas de Labs Bio, Fis e Quim",
+      "descricao": "Olá! Como havíamos comentado, realizaremos uma encontro com os profs de Labs para treinamento e sugestões de práticas para os Anos Iniciais. Por gentileza, responda se irá participar para prepararmos os materiais de apoio. Até lá...",
+      "resumo_original": "Práticas de Labs Bio, Fis e Quim",
       "local": "",
-      "data_evento": "2026-12-08",
-      "prazo": "2026-12-08",
-      "urgencia": "esta_semana",
-      "fonte": "google_calendar"
-    },
-    {
-      "id": "10f74hvj6d6nt9nuf76qjciotj@google.com",
-      "tipo": "evento",
-      "materia": "Geral",
-      "titulo": "Encerramento do Ano Letivo",
-      "descricao": "",
-      "resumo_original": "Encerramento do Ano Letivo",
-      "local": "",
-      "data_evento": "2026-12-18",
-      "prazo": "2026-12-18",
-      "urgencia": "proximos_dias",
-      "fonte": "google_calendar"
-    },
-    {
-      "id": "2ea2b6dudvurc4ap7j4bma6cba@google.com",
-      "tipo": "evento",
-      "materia": "História",
-      "titulo": "Reav. Final: História",
-      "descricao": "",
-      "resumo_original": "Reav. Final: História",
-      "local": "",
-      "data_evento": "2026-12-11",
-      "prazo": "2026-12-11",
-      "urgencia": "esta_semana",
-      "fonte": "google_calendar"
-    },
-    {
-      "id": "0a513vh847ppnl16usjqrdf3qp@google.com#2027-11-10",
-      "tipo": "tarefa",
-      "materia": "Geral",
-      "titulo": "Assunto: Passeio de Confraternização Com muita alegria, informamos que realizaremos o passeio ao Sítio Santo Agostinho, localizado no bairro do Camorim. Será um dia de convivência, lazer e diversão. Os alunos estarão acompanhados pela equipe pedagógica, professores e inspetores, garantindo segurança e acolhimento em todas as atividades. No dia do passeio, pedimos que os alunos usem roupas confortáveis para brincar, correr e aproveitar cada momento. Sugerimos que levem: - Roupa de banho e toalha - Protetor solar e repelente - Bolas ou jogos de que gostem 1. VALOR DA ATIVIDADE Para cobrir as despesas com transporte, alimentação e equipe de apoio, o valor por aluno será de R$ 185,00. Refeições No almoço, será oferecido um saboroso churrasco, seguido de um lanche especial preparado para os alunos antes do embarque de volta à escola. 2. DATAS DO PASSEIO Data Turma 23/11 (segunda-feira) 3º ano 24/11 (terça-feira) 4º ano 25/11 (quarta-feira) 5º ano 26/11 (quinta-feira) 2º ano 27/11 (sexta-feira) 1º ano 3. HORÁRIOS Horário Atividade 12h10 Acolhida no ginásio 12h30 Embarque 13h00 Almoço 16h00 Lanche 16h30 Horário de regresso 17h40 Chegada ao CSA 4. CRONOGRAMA E ORIENTAÇÕES PARA INSCRIÇÃO 1ª Até 10/11 Acesso ao site Acessar o site do colégio na seção “Secretaria On-line” para realizar a inscrição. Após o login, escolha o botão “Inscrições”. 2ª 11/11 Emissão do boleto O boleto ficará disponível na “Secretaria On-line”, no botão “Boletos”. 3ª 13/11 Vencimento do boleto O boleto deve ser pago até a data prevista. 5. INFORMAÇÕES IMPORTANTES - Só o pagamento dentro do vencimento garante a vaga do aluno. A saída será realizada somente com a inscrição de, no mínimo, 50% dos alunos; - Os alunos irão acompanhados de seus professores, da coordenação/orientação e inspetores; - É indicado o uso de protetor solar e repelente; - O evento está sujeito às condições meteorológicas. Acompanhe as orientações nas salas virtuais do Google Classroom; - Os alunos não devem levar materiais desnecessários. Importante identificar seus pertences. Estamos entusiasmados com essa oportunidade de aprendizado vivencial e contamos com a participação de todos para tornar esse dia memorável para nossas crianças.",
-      "descricao": "Assunto: Passeio de Confraternização Com muita alegria, informamos que realizaremos o passeio ao Sítio Santo Agostinho, localizado no bairro do Camorim. Será um dia de convivência, lazer e diversão. Os alunos estarão acompanhados pela equipe pedagógica, professores e inspetores, garantindo segurança e acolhimento em todas as atividades. No dia do passeio, pedimos que os alunos usem roupas confortáveis para brincar, correr e aproveitar cada momento. Sugerimos que levem: - Roupa de banho e toalha - Protetor solar e repelente - Bolas ou jogos de que gostem 1. VALOR DA ATIVIDADE Para cobrir as despesas com transporte, alimentação e equipe de apoio, o valor por aluno será de R$ 185,00. Refeições No almoço, será oferecido um saboroso churrasco, seguido de um lanche especial preparado para os alunos antes do embarque de volta à escola. 2. DATAS DO PASSEIO Data Turma 23/11 (segunda-feira) 3º ano 24/11 (terça-feira) 4º ano 25/11 (quarta-feira) 5º ano 26/11 (quinta-feira) 2º ano 27/11 (sexta-feira) 1º ano 3. HORÁRIOS Horário Atividade 12h10 Acolhida no ginásio 12h30 Embarque 13h00 Almoço 16h00 Lanche 16h30 Horário de regresso 17h40 Chegada ao CSA 4. CRONOGRAMA E ORIENTAÇÕES PARA INSCRIÇÃO 1ª Até 10/11 Acesso ao site Acessar o site do colégio na seção “Secretaria On-line” para realizar a inscrição. Após o login, escolha o botão “Inscrições”. 2ª 11/11 Emissão do boleto O boleto ficará disponível na “Secretaria On-line”, no botão “Boletos”. 3ª 13/11 Vencimento do boleto O boleto deve ser pago até a data prevista. 5. INFORMAÇÕES IMPORTANTES - Só o pagamento dentro do vencimento garante a vaga do aluno. A saída será realizada somente com a inscrição de, no mínimo, 50% dos alunos; - Os alunos irão acompanhados de seus professores, da coordenação/orientação e inspetores; - É indicado o uso de protetor solar e repelente; - O evento está sujeito às condições meteorológicas. Acompanhe as orientações nas salas virtuais do Google Classroom; - Os alunos não devem levar materiais desnecessários. Importante identificar seus pertences. Estamos entusiasmados com essa oportunidade de aprendizado vivencial e contamos com a participação de todos para tornar esse dia memorável para nossas crianças.",
-      "resumo_original": "Passeio de Confraternização",
-      "local": "",
-      "data_evento": "2026-11-24",
-      "prazo": "2027-11-10",
-      "urgencia": "proximos_dias",
-      "fonte": "google_calendar"
-    },
-    {
-      "id": "0a513vh847ppnl16usjqrdf3qp@google.com#2027-11-11",
-      "tipo": "tarefa",
-      "materia": "Geral",
-      "titulo": "Assunto: Passeio de Confraternização Com muita alegria, informamos que realizaremos o passeio ao Sítio Santo Agostinho, localizado no bairro do Camorim. Será um dia de convivência, lazer e diversão. Os alunos estarão acompanhados pela equipe pedagógica, professores e inspetores, garantindo segurança e acolhimento em todas as atividades. No dia do passeio, pedimos que os alunos usem roupas confortáveis para brincar, correr e aproveitar cada momento. Sugerimos que levem: - Roupa de banho e toalha - Protetor solar e repelente - Bolas ou jogos de que gostem 1. VALOR DA ATIVIDADE Para cobrir as despesas com transporte, alimentação e equipe de apoio, o valor por aluno será de R$ 185,00. Refeições No almoço, será oferecido um saboroso churrasco, seguido de um lanche especial preparado para os alunos antes do embarque de volta à escola. 2. DATAS DO PASSEIO Data Turma 23/11 (segunda-feira) 3º ano 24/11 (terça-feira) 4º ano 25/11 (quarta-feira) 5º ano 26/11 (quinta-feira) 2º ano 27/11 (sexta-feira) 1º ano 3. HORÁRIOS Horário Atividade 12h10 Acolhida no ginásio 12h30 Embarque 13h00 Almoço 16h00 Lanche 16h30 Horário de regresso 17h40 Chegada ao CSA 4. CRONOGRAMA E ORIENTAÇÕES PARA INSCRIÇÃO 1ª Até 10/11 Acesso ao site Acessar o site do colégio na seção “Secretaria On-line” para realizar a inscrição. Após o login, escolha o botão “Inscrições”. 2ª 11/11 Emissão do boleto O boleto ficará disponível na “Secretaria On-line”, no botão “Boletos”. 3ª 13/11 Vencimento do boleto O boleto deve ser pago até a data prevista. 5. INFORMAÇÕES IMPORTANTES - Só o pagamento dentro do vencimento garante a vaga do aluno. A saída será realizada somente com a inscrição de, no mínimo, 50% dos alunos; - Os alunos irão acompanhados de seus professores, da coordenação/orientação e inspetores; - É indicado o uso de protetor solar e repelente; - O evento está sujeito às condições meteorológicas. Acompanhe as orientações nas salas virtuais do Google Classroom; - Os alunos não devem levar materiais desnecessários. Importante identificar seus pertences. Estamos entusiasmados com essa oportunidade de aprendizado vivencial e contamos com a participação de todos para tornar esse dia memorável para nossas crianças.",
-      "descricao": "Assunto: Passeio de Confraternização Com muita alegria, informamos que realizaremos o passeio ao Sítio Santo Agostinho, localizado no bairro do Camorim. Será um dia de convivência, lazer e diversão. Os alunos estarão acompanhados pela equipe pedagógica, professores e inspetores, garantindo segurança e acolhimento em todas as atividades. No dia do passeio, pedimos que os alunos usem roupas confortáveis para brincar, correr e aproveitar cada momento. Sugerimos que levem: - Roupa de banho e toalha - Protetor solar e repelente - Bolas ou jogos de que gostem 1. VALOR DA ATIVIDADE Para cobrir as despesas com transporte, alimentação e equipe de apoio, o valor por aluno será de R$ 185,00. Refeições No almoço, será oferecido um saboroso churrasco, seguido de um lanche especial preparado para os alunos antes do embarque de volta à escola. 2. DATAS DO PASSEIO Data Turma 23/11 (segunda-feira) 3º ano 24/11 (terça-feira) 4º ano 25/11 (quarta-feira) 5º ano 26/11 (quinta-feira) 2º ano 27/11 (sexta-feira) 1º ano 3. HORÁRIOS Horário Atividade 12h10 Acolhida no ginásio 12h30 Embarque 13h00 Almoço 16h00 Lanche 16h30 Horário de regresso 17h40 Chegada ao CSA 4. CRONOGRAMA E ORIENTAÇÕES PARA INSCRIÇÃO 1ª Até 10/11 Acesso ao site Acessar o site do colégio na seção “Secretaria On-line” para realizar a inscrição. Após o login, escolha o botão “Inscrições”. 2ª 11/11 Emissão do boleto O boleto ficará disponível na “Secretaria On-line”, no botão “Boletos”. 3ª 13/11 Vencimento do boleto O boleto deve ser pago até a data prevista. 5. INFORMAÇÕES IMPORTANTES - Só o pagamento dentro do vencimento garante a vaga do aluno. A saída será realizada somente com a inscrição de, no mínimo, 50% dos alunos; - Os alunos irão acompanhados de seus professores, da coordenação/orientação e inspetores; - É indicado o uso de protetor solar e repelente; - O evento está sujeito às condições meteorológicas. Acompanhe as orientações nas salas virtuais do Google Classroom; - Os alunos não devem levar materiais desnecessários. Importante identificar seus pertences. Estamos entusiasmados com essa oportunidade de aprendizado vivencial e contamos com a participação de todos para tornar esse dia memorável para nossas crianças.",
-      "resumo_original": "Passeio de Confraternização",
-      "local": "",
-      "data_evento": "2026-11-24",
-      "prazo": "2027-11-11",
-      "urgencia": "proximos_dias",
-      "fonte": "google_calendar"
-    },
-    {
-      "id": "0a513vh847ppnl16usjqrdf3qp@google.com#2027-11-13",
-      "tipo": "tarefa",
-      "materia": "Geral",
-      "titulo": "Assunto: Passeio de Confraternização Com muita alegria, informamos que realizaremos o passeio ao Sítio Santo Agostinho, localizado no bairro do Camorim. Será um dia de convivência, lazer e diversão. Os alunos estarão acompanhados pela equipe pedagógica, professores e inspetores, garantindo segurança e acolhimento em todas as atividades. No dia do passeio, pedimos que os alunos usem roupas confortáveis para brincar, correr e aproveitar cada momento. Sugerimos que levem: - Roupa de banho e toalha - Protetor solar e repelente - Bolas ou jogos de que gostem 1. VALOR DA ATIVIDADE Para cobrir as despesas com transporte, alimentação e equipe de apoio, o valor por aluno será de R$ 185,00. Refeições No almoço, será oferecido um saboroso churrasco, seguido de um lanche especial preparado para os alunos antes do embarque de volta à escola. 2. DATAS DO PASSEIO Data Turma 23/11 (segunda-feira) 3º ano 24/11 (terça-feira) 4º ano 25/11 (quarta-feira) 5º ano 26/11 (quinta-feira) 2º ano 27/11 (sexta-feira) 1º ano 3. HORÁRIOS Horário Atividade 12h10 Acolhida no ginásio 12h30 Embarque 13h00 Almoço 16h00 Lanche 16h30 Horário de regresso 17h40 Chegada ao CSA 4. CRONOGRAMA E ORIENTAÇÕES PARA INSCRIÇÃO 1ª Até 10/11 Acesso ao site Acessar o site do colégio na seção “Secretaria On-line” para realizar a inscrição. Após o login, escolha o botão “Inscrições”. 2ª 11/11 Emissão do boleto O boleto ficará disponível na “Secretaria On-line”, no botão “Boletos”. 3ª 13/11 Vencimento do boleto O boleto deve ser pago até a data prevista. 5. INFORMAÇÕES IMPORTANTES - Só o pagamento dentro do vencimento garante a vaga do aluno. A saída será realizada somente com a inscrição de, no mínimo, 50% dos alunos; - Os alunos irão acompanhados de seus professores, da coordenação/orientação e inspetores; - É indicado o uso de protetor solar e repelente; - O evento está sujeito às condições meteorológicas. Acompanhe as orientações nas salas virtuais do Google Classroom; - Os alunos não devem levar materiais desnecessários. Importante identificar seus pertences. Estamos entusiasmados com essa oportunidade de aprendizado vivencial e contamos com a participação de todos para tornar esse dia memorável para nossas crianças.",
-      "descricao": "Assunto: Passeio de Confraternização Com muita alegria, informamos que realizaremos o passeio ao Sítio Santo Agostinho, localizado no bairro do Camorim. Será um dia de convivência, lazer e diversão. Os alunos estarão acompanhados pela equipe pedagógica, professores e inspetores, garantindo segurança e acolhimento em todas as atividades. No dia do passeio, pedimos que os alunos usem roupas confortáveis para brincar, correr e aproveitar cada momento. Sugerimos que levem: - Roupa de banho e toalha - Protetor solar e repelente - Bolas ou jogos de que gostem 1. VALOR DA ATIVIDADE Para cobrir as despesas com transporte, alimentação e equipe de apoio, o valor por aluno será de R$ 185,00. Refeições No almoço, será oferecido um saboroso churrasco, seguido de um lanche especial preparado para os alunos antes do embarque de volta à escola. 2. DATAS DO PASSEIO Data Turma 23/11 (segunda-feira) 3º ano 24/11 (terça-feira) 4º ano 25/11 (quarta-feira) 5º ano 26/11 (quinta-feira) 2º ano 27/11 (sexta-feira) 1º ano 3. HORÁRIOS Horário Atividade 12h10 Acolhida no ginásio 12h30 Embarque 13h00 Almoço 16h00 Lanche 16h30 Horário de regresso 17h40 Chegada ao CSA 4. CRONOGRAMA E ORIENTAÇÕES PARA INSCRIÇÃO 1ª Até 10/11 Acesso ao site Acessar o site do colégio na seção “Secretaria On-line” para realizar a inscrição. Após o login, escolha o botão “Inscrições”. 2ª 11/11 Emissão do boleto O boleto ficará disponível na “Secretaria On-line”, no botão “Boletos”. 3ª 13/11 Vencimento do boleto O boleto deve ser pago até a data prevista. 5. INFORMAÇÕES IMPORTANTES - Só o pagamento dentro do vencimento garante a vaga do aluno. A saída será realizada somente com a inscrição de, no mínimo, 50% dos alunos; - Os alunos irão acompanhados de seus professores, da coordenação/orientação e inspetores; - É indicado o uso de protetor solar e repelente; - O evento está sujeito às condições meteorológicas. Acompanhe as orientações nas salas virtuais do Google Classroom; - Os alunos não devem levar materiais desnecessários. Importante identificar seus pertences. Estamos entusiasmados com essa oportunidade de aprendizado vivencial e contamos com a participação de todos para tornar esse dia memorável para nossas crianças.",
-      "resumo_original": "Passeio de Confraternização",
-      "local": "",
-      "data_evento": "2026-11-24",
-      "prazo": "2027-11-13",
-      "urgencia": "proximos_dias",
-      "fonte": "google_calendar"
-    },
-    {
-      "id": "7k231fct8hq0rueq5amk99d005@google.com",
-      "tipo": "evento",
-      "materia": "Matemática",
-      "titulo": "Reav. Final: Matemática",
-      "descricao": "",
-      "resumo_original": "Reav. Final: Matemática",
-      "local": "",
-      "data_evento": "2026-12-10",
-      "prazo": "2026-12-10",
-      "urgencia": "esta_semana",
+      "data_evento": "2026-12-14",
+      "prazo": "2026-12-14",
+      "urgencia": "amanha",
       "fonte": "google_calendar"
     }
   ]
