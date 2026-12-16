@@ -1,5 +1,5 @@
 ﻿{
-  "gerado_em": "2026-12-16T09:19:05-03:00",
+  "gerado_em": "2026-12-16T18:40:48-03:00",
   "calendario": {
     "fonte": "google_calendar_public_ics",
     "nome": "4º ano - Turma A",
@@ -16,16 +16,16 @@
   },
   "itens": [
     {
-      "id": "1ucai1fhvuiqk8o4glv5i1aps4@google.com",
+      "id": "10f74hvj6d6nt9nuf76qjciotj@google.com",
       "tipo": "evento",
       "materia": "Geral",
-      "titulo": "Natal de Nosso Senhor Jesus Cristo",
-      "descricao": "Confira os horários de Missa nas Redes Sociais do Colégio e da Paróquia Santo Agostinho e Santa Rita de Cássia.",
-      "resumo_original": "Natal de Nosso Senhor Jesus Cristo",
+      "titulo": "Encerramento do Ano Letivo",
+      "descricao": "",
+      "resumo_original": "Encerramento do Ano Letivo",
       "local": "",
-      "data_evento": "2026-12-25",
-      "prazo": "2026-12-25",
-      "urgencia": "proximos_dias",
+      "data_evento": "2026-12-18",
+      "prazo": "2026-12-18",
+      "urgencia": "esta_semana",
       "fonte": "google_calendar"
     },
     {
@@ -42,16 +42,16 @@
       "fonte": "google_calendar"
     },
     {
-      "id": "10f74hvj6d6nt9nuf76qjciotj@google.com",
+      "id": "1ucai1fhvuiqk8o4glv5i1aps4@google.com",
       "tipo": "evento",
       "materia": "Geral",
-      "titulo": "Encerramento do Ano Letivo",
-      "descricao": "",
-      "resumo_original": "Encerramento do Ano Letivo",
+      "titulo": "Natal de Nosso Senhor Jesus Cristo",
+      "descricao": "Confira os horários de Missa nas Redes Sociais do Colégio e da Paróquia Santo Agostinho e Santa Rita de Cássia.",
+      "resumo_original": "Natal de Nosso Senhor Jesus Cristo",
       "local": "",
-      "data_evento": "2026-12-18",
-      "prazo": "2026-12-18",
-      "urgencia": "esta_semana",
+      "data_evento": "2026-12-25",
+      "prazo": "2026-12-25",
+      "urgencia": "proximos_dias",
       "fonte": "google_calendar"
     }
   ]
