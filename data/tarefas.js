@@ -1,5 +1,5 @@
 ﻿window.__TAREFAS_DATA = {
-  "gerado_em": "2026-12-18T23:02:16-03:00",
+  "gerado_em": "2026-12-19T04:48:22-03:00",
   "calendario": {
     "fonte": "google_calendar_public_ics",
     "nome": "4º ano - Turma A",
@@ -8,26 +8,13 @@
     "dias_retroativos": 14
   },
   "resumo": {
-    "total_itens": 3,
+    "total_itens": 2,
     "tarefas": 0,
     "provas": 0,
     "avisos": 0,
-    "eventos": 3
+    "eventos": 2
   },
   "itens": [
-    {
-      "id": "10f74hvj6d6nt9nuf76qjciotj@google.com",
-      "tipo": "evento",
-      "materia": "Geral",
-      "titulo": "Encerramento do Ano Letivo",
-      "descricao": "",
-      "resumo_original": "Encerramento do Ano Letivo",
-      "local": "",
-      "data_evento": "2026-12-18",
-      "prazo": "2026-12-18",
-      "urgencia": "hoje",
-      "fonte": "google_calendar"
-    },
     {
       "id": "1ucai1fhvuiqk8o4glv5i1aps4@google.com",
       "tipo": "evento",
