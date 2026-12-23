@@ -1,5 +1,5 @@
 ﻿window.__TAREFAS_DATA = {
-  "gerado_em": "2026-12-22T18:54:22-03:00",
+  "gerado_em": "2026-12-22T23:13:48-03:00",
   "calendario": {
     "fonte": "google_calendar_public_ics",
     "nome": "4º ano - Turma A",
@@ -16,19 +16,6 @@
   },
   "itens": [
     {
-      "id": "59mhfs1ubi7c7l3j11guaak1ns@google.com",
-      "tipo": "evento",
-      "materia": "Geral",
-      "titulo": "Véspera do Natal de Nosso Senhor Jesus Cristo",
-      "descricao": "Confira os horários de Missa nas Redes Sociais do Colégio e da Paróquia Santo Agostinho e Santa Rita de Cássia.",
-      "resumo_original": "Véspera do Natal de Nosso Senhor Jesus Cristo",
-      "local": "",
-      "data_evento": "2026-12-24",
-      "prazo": "2026-12-24",
-      "urgencia": "esta_semana",
-      "fonte": "google_calendar"
-    },
-    {
       "id": "1ucai1fhvuiqk8o4glv5i1aps4@google.com",
       "tipo": "evento",
       "materia": "Geral",
@@ -38,6 +25,19 @@
       "local": "",
       "data_evento": "2026-12-25",
       "prazo": "2026-12-25",
+      "urgencia": "esta_semana",
+      "fonte": "google_calendar"
+    },
+    {
+      "id": "59mhfs1ubi7c7l3j11guaak1ns@google.com",
+      "tipo": "evento",
+      "materia": "Geral",
+      "titulo": "Véspera do Natal de Nosso Senhor Jesus Cristo",
+      "descricao": "Confira os horários de Missa nas Redes Sociais do Colégio e da Paróquia Santo Agostinho e Santa Rita de Cássia.",
+      "resumo_original": "Véspera do Natal de Nosso Senhor Jesus Cristo",
+      "local": "",
+      "data_evento": "2026-12-24",
+      "prazo": "2026-12-24",
       "urgencia": "esta_semana",
       "fonte": "google_calendar"
     }
