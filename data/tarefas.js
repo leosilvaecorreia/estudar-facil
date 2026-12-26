@@ -1,5 +1,5 @@
 ﻿window.__TAREFAS_DATA = {
-  "gerado_em": "2026-12-25T20:54:39-03:00",
+  "gerado_em": "2026-12-26T02:43:37-03:00",
   "calendario": {
     "fonte": "google_calendar_public_ics",
     "nome": "4º ano - Turma A",
@@ -8,25 +8,11 @@
     "dias_retroativos": 14
   },
   "resumo": {
-    "total_itens": 1,
+    "total_itens": 0,
     "tarefas": 0,
     "provas": 0,
     "avisos": 0,
-    "eventos": 1
+    "eventos": 0
   },
-  "itens": [
-    {
-      "id": "1ucai1fhvuiqk8o4glv5i1aps4@google.com",
-      "tipo": "evento",
-      "materia": "Geral",
-      "titulo": "Natal de Nosso Senhor Jesus Cristo",
-      "descricao": "Confira os horários de Missa nas Redes Sociais do Colégio e da Paróquia Santo Agostinho e Santa Rita de Cássia.",
-      "resumo_original": "Natal de Nosso Senhor Jesus Cristo",
-      "local": "",
-      "data_evento": "2026-12-25",
-      "prazo": "2026-12-25",
-      "urgencia": "hoje",
-      "fonte": "google_calendar"
-    }
-  ]
+  "itens": []
 };
